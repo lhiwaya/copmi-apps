@@ -4,12 +4,13 @@ This repository contains supplementary files for the research study "Evaluating 
 
 ## Contents
 
+- **Results from the app search process**: Tabulated results of the lists of apps identified, and further shortlisted for the study.
 - **Results from MARS Evaluation**: Raw results from the three evaluators in the MARS evaluation.
 
 ## Files
 
-- `Filename 1`: The first file...
-- `Filename 2`: The second file...
+- `list of searched and included apps.xlsx`: spreadsheets used during the search process, identifying apps through the reference group and website searches.
+- `Mobile Apps for Children and Youth - COPMI Project - Mobile Application Rating Scale (MARS) (Responses)`: results from the MARS evaluations performed by the research team and reference group.
 
 ## Research Context
 
